@@ -1,16 +1,52 @@
-# React + Vite
+# Portfolio — Digital Experience Architect
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive portfolio website built with **React**, **Vite**, and **Tailwind CSS**. Featuring interactive 3D elements, smooth kinetic motion, and elegant typography.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+**[View Live Portfolio](https://sreej1305.github.io/Portfolio/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
+- **Dynamic 3D Star Cursor**: Custom kinetic mouse tracking with spring physics and reactive states.
+- **Glassmorphism UI**: Premium dark-mode aesthetic with blurred surfaces and vibrant gradients.
+- **Smooth Content Loading**: Integrated animated loading sequence for a polished first impression.
+- **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
+- **Animated Sections**: Leverages Framer Motion and React Intersection Observer for staggered entrance animations.
 
-## React Compiler
+## 🛠️ Tech Stack
+- **Framework**: [React 18](https://reactjs.org/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Typeface**: Bricolage Grotesque
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📂 Project Structure
+- `/src/components`: UI sections (Hero, About, Projects, etc.)
+- `/src/lib`: Utility functions and global parameters
+- `/src/api`: Integration hooks
+- `/public`: Static assets and icons
 
-## Expanding the ESLint configuration
+## 💻 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/sreej1305/Portfolio.git
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
+
+---
+Built with ❤️ by [Sreej](https://github.com/sreej1305)
